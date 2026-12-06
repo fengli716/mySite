@@ -1,162 +1,87 @@
-* {
-  box-sizing: border-box;
-  -moz-box-sizing: border-box;
+.gallery-heading { padding-bottom: 28px; }
+
+.gallery-heading h1 {
+  font-size: clamp(36px, 5vw, 64px);
+  overflow-wrap: anywhere;
+  text-wrap: balance;
 }
-html {
-  height: 100%;
+
+.gallery-crumbs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 9px;
+  margin-bottom: 16px;
+  color: var(--muted);
+  font-size: 13px;
 }
-html,
-body {
+
+.album-grid,
+.photo-grid {
+  display: grid;
+  gap: 20px;
   padding: 0;
   margin: 0;
+  list-style: none;
 }
-body {
-  background: #fff;
-  color: #444;
-  font-family: 'Open Sans', sans-serif;
-  font-size: 16px;
-  font-weight: lighter;
-  margin-bottom: 1em;
-}
-a {
-  color: #444;
-  text-decoration: none;
-}
-.clearfix:after {
-  content: " ";
+
+.album-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); }
+.album-grid > li { min-width: 0; }
+
+.album-card {
   display: block;
-  clear: both;
+  height: 100%;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
 }
-.noselect {
-  cursor: default;
-  -webkit-touch-callout: none;
-  -webkit-user-select: none;
-  -khtml-user-select: none;
-  -moz-user-select: none;
-  -ms-user-select: none;
-  user-select: none;
-}
-#container {
-  padding: 2em;
-}
-header {
-  font-size: 1.8em;
-  margin-bottom: 1.1em;
-}
-h1 {
-  display: inline-block;
-  font-weight: bold;
-}
-h1 a {
-  color: #444;
-}
-footer {
-  color: #666;
-  font-size: 0.9em;
-  font-style: italic;
-  margin-top: 3em;
-}
-footer a {
-  color: #17baef;
-}
-nav.breadcrumbs {
-  border-bottom: 1px solid #ddd;
-  font-size: 1.2em;
-  margin-bottom: 2em;
-  padding: 0em 0em 0.8em 0.1em;
-}
-#albums,
-#media {
-  margin: 0em;
-}
-#albums a {
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  display: inline-block;
-  margin-right: 2em;
-  margin-bottom: 3em;
-  position: relative;
-  overflow: hidden;
-  width: 300px;
-  height: 220px;
-  background-size: cover;
-  border-radius: 8px;
-}
-#albums .info {
-  position: absolute;
-  padding: 1em;
-  background: rgba(0, 0, 0, 0.3);
-  color: #fff;
-  font-size: 0.9em;
-  line-height: 1.2em;
-  margin: 0;
+
+.album-card:hover { border-color: var(--accent); }
+
+.album-cover {
+  display: block;
   width: 100%;
-  font-weight: bold;
-  bottom: 0;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: 5px 5px 0 0;
+  background: var(--card);
 }
-#albums h3 {
-  font-size: 1.3em;
-  margin-bottom: 0.2em;
+
+.album-copy { position: relative; padding: 13px 38px 14px 16px; }
+
+.album-copy h2 {
+  margin: 0;
+  font: 700 22px/1.32 var(--serif);
+  overflow-wrap: anywhere;
 }
-#media li {
-  float: left;
-  margin-right: 0.4em;
-  margin-bottom: 0.2em;
-  position: relative;
+
+.album-meta { margin: 4px 0 0; color: var(--muted); font-size: 13px; }
+.album-arrow { position: absolute; inset: 14px 15px auto auto; color: var(--accent); font-size: 15px; }
+
+.photo-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 225px), 1fr)); gap: 14px; }
+.photo-grid > li { min-width: 0; }
+
+.photo-link {
+  display: block;
+  border: 1px solid var(--rule);
+  border-radius: 5px;
+  overflow: hidden;
+  background: var(--card);
   cursor: zoom-in;
 }
-#media a {
-  display: inline-block;
-}
-#media img {
-  border-radius: 8px;
+
+.photo-link:hover { border-color: var(--accent); }
+
+.photo-link img {
   display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
 }
-#media li .video-overlay {
-  left: 50%;
-  height: 48px;
-  margin-left: -24px;
-  margin-top: -24px;
-  position: absolute;
-  top: 50%;
-  width: 48px;
-}
-@media only screen and (max-width: 360px) {
-  #albums a {
-    width: 100%;
-    height: 190px;
-  }
-}
-nav.pagination {
-  color: #666;
-  display: inline-block;
-  font-size: 1em;
-  margin-top: 2em;
-  padding: 0em 0em 0.5em 0em;
-}
-nav.pagination .page {
-  margin-right: 0.2em;
-}
-nav.pagination .page.current {
-  font-weight: bold;
-}
-nav.pagination a {
-  color: #666;
-}
-#zip {
-  color: #666;
-  margin-bottom: 2em;
-}
-#zip a {
-  color: #3399ff;
-}
-header {
-  background: #ffffff;
-  font: 30px ;
-  color: #0a8dff;
-}
-body {
-  background: #1c1c1c;
-  font: 10px sans-serif;
-  color: aliceblue;
+
+.gallery-children + .photo-grid { margin-top: 30px; }
+
+@media (max-width: 600px) {
+  .gallery-heading { padding-block: 33px 22px; }
+  .album-grid { gap: 16px; }
+  .photo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
 }
