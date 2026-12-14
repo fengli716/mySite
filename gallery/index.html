@@ -1,19 +1,22 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="zh-CN" id="top">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="相册 · 23 个相册 · 202 张照片">
   <link rel="canonical" href="https://feng.place/gallery/">
   <title>相册 · Feng</title>
-  <link rel="stylesheet" href="/feng/style.css">
+  <script>try{if(localStorage.getItem('feng-coast')==='night')document.documentElement.dataset.mode='night'}catch{}</script>
+  <link rel="icon" href="/feng/art/cat.png">
   <link rel="stylesheet" href="public/theme.css">
+  <link rel="stylesheet" href="/feng/style.css">
+  <script defer src="/feng/coast.js"></script>
   <script defer src="/feng/widgets.js"></script>
 </head>
 <body>
   <header class="site-header">
     <div class="wrap site-bar">
-      <span class="brand">Feng's place</span>
+      <span class="brand"><img class="pixel mascot" width="34" height="32" src="/feng/art/cat.png" alt="">Feng's place</span>
       <nav class="site-nav" aria-label="站点导航">
         <a href="/">首页</a>
         <a href="/archives/">归档</a>
@@ -21,6 +24,10 @@
         <a href="/about/">关于</a>
         <a href="/gallery/" aria-current="page">相册</a>
       </nav>
+      <div class="tools">
+        <button id="find" aria-label="搜索文章" title="搜索文章 (/)"><svg class="icon icon-search" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="7.3"/><path d="m16 16 5 5"/></svg></button>
+        <button id="mode" aria-label="切换夜间模式" title="切换夜间模式"><svg class="icon icon-moon" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 14.1A9 9 0 0 1 9.9 3.2a9 9 0 1 0 10.9 10.9Z"/></svg><svg class="icon icon-sun" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button>
+      </div>
     </div>
   </header>
   <main class="wrap">
@@ -90,7 +97,14 @@
         <span class="visit-fallback">—</span>
       </span>
     </div>
-    <a href="/archives/">文章归档 <span aria-hidden="true">↗</span></a>
+    <a href="#top">回到顶部 <svg class="icon icon-up" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-6 6 6-6 6 6"/></svg></a>
   </footer>
+  <dialog aria-label="搜索文章">
+    <div class="search-field">
+      <svg class="icon icon-search" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="7.3"/><path d="m16 16 5 5"/></svg><input type="search" placeholder="搜索文章标题和正文" aria-label="搜索文章标题和正文" autofocus>
+      <button type="button" aria-label="关闭搜索"><svg class="icon icon-close" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+    </div>
+    <div class="results" aria-live="polite"></div>
+  </dialog>
 </body>
 </html>

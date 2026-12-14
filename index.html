@@ -1,6 +1,6 @@
 
 <!doctype html>
-<html lang="zh-CN">
+<html lang="zh-CN" id="top">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -19,14 +19,17 @@
 <meta property="article:tag" content="indie game">
 <meta property="article:tag" content="gundam">
 <meta name="twitter:card" content="summary">
+  <script>try{if(localStorage.getItem('feng-coast')==='night')document.documentElement.dataset.mode='night'}catch{}</script>
+  <link rel="icon" href="/feng/art/cat.png">
   <link rel="stylesheet" href="/feng/style.css">
 
+  <script defer src="/feng/coast.js"></script>
   <script defer src="/feng/widgets.js"></script>
 <meta name="generator" content="Hexo 7.3.0"></head>
 <body>
   <header class="site-header">
     <div class="wrap site-bar">
-      <span class="brand">Feng's place</span>
+      <span class="brand"><img class="pixel mascot" width="34" height="32" src="/feng/art/cat.png" alt="">Feng's place</span>
       <nav class="site-nav" aria-label="站点导航">
 
           <a href="/" aria-current="page">首页</a>
@@ -40,89 +43,139 @@
           <a href="/gallery/">相册</a>
 
       </nav>
+      <div class="tools">
+        <button id="find" aria-label="搜索文章" title="搜索文章 (/)"><svg class="icon icon-search" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="7.3"/><path d="m16 16 5 5"/></svg></button>
+        <button id="mode" aria-label="切换夜间模式" title="切换夜间模式"><svg class="icon icon-moon" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 14.1A9 9 0 0 1 9.9 3.2a9 9 0 1 0 10.9 10.9Z"/></svg><svg class="icon icon-sun" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button>
+      </div>
     </div>
   </header>
+
 <main class="wrap">
-  <div class="introduction">
-    <h1>Feng</h1>
+  <section class="horizon" aria-label="Feng">
+    <h1>Feng<img class="pixel heart" src="/feng/art/heart.png" width="26" height="24" alt=""></h1>
     <p>独立游戏开发者阿丰哥哥</p>
-  </div>
+  </section>
   <div class="home-layout">
-    <section aria-labelledby="recent-title">
-      <div class="section-heading">
-        <h2 id="recent-title">最新文章</h2>
-        <a class="text-link" href="/archives/">全部归档 <span aria-hidden="true">↗</span></a>
+    <section>
+      <div class="block-title">
+        <h2><svg class="icon icon-posts" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h6M10 15l1-4 8-8a2 2 0 0 1 3 3l-8 8-4 1Z"/></svg>最新文章</h2>
+        <a href="/archives/">全部归档 <svg class="icon icon-next" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
       </div>
-      <ul class="post-list">
+      <ul class="stories">
 
-          <li class="featured">
-            <a class="post-link" href="/blog/2026/12070341/">
-              <h3 class="post-title">1979 AI时代带来的翻译解析</h3>
-              <time class="post-date" datetime="2026-12-07">2026.12.07</time>
-              <p class="post-summary">The Smashing Pumpkins的这首《1979》，我从20多年前上大学的时候开始听，当时可太喜欢了…… 2000年代，家里没什么钱，大一给我读书的伙食费只有300块，省吃俭用存点碎银，朋友叫一起去吉他店玩，…</p>
-<span class="text-link read-post">阅读全文 <span aria-hidden="true">↗</span></span>
-            </a>
-          </li>
+        <li><a href="/blog/2026/12070341/" class="story">
+          <div>
+            <div class="meta"><time datetime="2026-12-07">2026.12.07</time>
+              <span><svg class="icon icon-time" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.4 2"/></svg>17 分钟</span></div>
+            <h3>1979 AI时代带来的翻译解析</h3>
+            <p>The Smashing Pumpkins的这首《1979》，我从20多年前上大学的时候开始听，当时可太喜欢了…… 2000年代，家里没什么钱，大一给我读书的伙食费只有300块，省吃俭用存点碎银，朋友叫一起去吉他店玩，…</p>
+          </div>
+          <img class="pixel stamp stamp-tape" src="/feng/art/tape.png" width="96" height="80" alt="">
+        </a></li>
 
-          <li>
-            <a class="post-link" href="/blog/2026/09090353/">
-              <h3 class="post-title">第一次坐飞机就遇到险情</h3>
-              <time class="post-date" datetime="2026-09-09">2026.09.09</time>
-              <p class="post-summary">十几年前第一次出国，第一次坐飞机。 上了机一切都感觉很新鲜。 就座后，隔壁是个来自荷兰的小伙，和他用蹩脚的英语国际尬聊了会儿。飞机快降落了，我看他在哼哼什么，…</p>
+        <li><a href="/blog/2026/09090353/" class="story">
+          <div>
+            <div class="meta"><time datetime="2026-09-09">2026.09.09</time>
+              <span><svg class="icon icon-time" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.4 2"/></svg>1 分钟</span></div>
+            <h3>第一次坐飞机就遇到险情</h3>
+            <p>十几年前第一次出国，第一次坐飞机。 上了机一切都感觉很新鲜。 就座后，隔壁是个来自荷兰的小伙，和他用蹩脚的英语国际尬聊了会儿。飞机快降落了，我看他在哼哼什么，…</p>
+          </div>
+          <img class="pixel stamp stamp-flight" src="/feng/art/flight.png" width="96" height="80" alt="">
+        </a></li>
 
-            </a>
-          </li>
+        <li><a href="/blog/2025/05222125/" class="story">
+          <div>
+            <div class="meta"><time datetime="2025-05-23">2025.05.23</time>
+              <span><svg class="icon icon-time" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.4 2"/></svg>2 分钟</span></div>
+            <h3>买了个KINDLE</h3>
+            <p>年初突发奇想，买了个kindle，下了一堆漫画来看，有些很久以前看过一两本或三四本，但是都一直没有机会看完。或者是之前在漫画网站上看，当时还没更新完，现在补完…</p>
+          </div>
+          <img class="pixel stamp stamp-books" src="/feng/art/books.png" width="96" height="80" alt="">
+        </a></li>
 
-          <li>
-            <a class="post-link" href="/blog/2025/05222125/">
-              <h3 class="post-title">买了个KINDLE</h3>
-              <time class="post-date" datetime="2025-05-23">2025.05.23</time>
-              <p class="post-summary">年初突发奇想，买了个kindle，下了一堆漫画来看，有些很久以前看过一两本或三四本，但是都一直没有机会看完。或者是之前在漫画网站上看，当时还没更新完，现在补完…</p>
+        <li><a href="/blog/2025/01061414/" class="story">
+          <div>
+            <div class="meta"><time datetime="2025-01-07">2025.01.07</time>
+              <span><svg class="icon icon-time" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.4 2"/></svg>1 分钟</span></div>
+            <h3>时间和其他</h3>
+            <p>年轻的时候，总是觉得时间过得很快。比如说做一个游戏，恨不得一个月做完一个。现在却觉得，一个月？什么都做不到。给一年时间，好像也只能搭个基础而已。 项目如此，人…</p>
+          </div>
+          <img class="pixel stamp stamp-time" src="/feng/art/time.png" width="96" height="80" alt="">
+        </a></li>
 
-            </a>
-          </li>
+        <li><a href="/blog/2024/10151758/" class="story">
+          <div>
+            <div class="meta"><time datetime="2024-10-16">2024.10.16</time>
+              <span><svg class="icon icon-time" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.4 2"/></svg>8 分钟</span></div>
+            <h3>聊聊黑神话悟空的一些（令人烦躁的）设计</h3>
+            <p>（目前进度：Steam全成就，根器集齐，四周目中，二郎神依旧是我最讨厌的设计，下面会细说） 如果是一个减分制的打分系统，黑神话肯定不是满分，而且会扣很多分。如…</p>
+          </div>
+          <img class="pixel stamp stamp-crown" src="/feng/art/crown.png" width="96" height="80" alt="">
+        </a></li>
 
-          <li>
-            <a class="post-link" href="/blog/2025/01061414/">
-              <h3 class="post-title">时间和其他</h3>
-              <time class="post-date" datetime="2025-01-07">2025.01.07</time>
-              <p class="post-summary">年轻的时候，总是觉得时间过得很快。比如说做一个游戏，恨不得一个月做完一个。现在却觉得，一个月？什么都做不到。给一年时间，好像也只能搭个基础而已。 项目如此，人…</p>
-
-            </a>
-          </li>
-
-          <li>
-            <a class="post-link" href="/blog/2024/10151758/">
-              <h3 class="post-title">聊聊黑神话悟空的一些（令人烦躁的）设计</h3>
-              <time class="post-date" datetime="2024-10-16">2024.10.16</time>
-              <p class="post-summary">（目前进度：Steam全成就，根器集齐，四周目中，二郎神依旧是我最讨厌的设计，下面会细说） 如果是一个减分制的打分系统，黑神话肯定不是满分，而且会扣很多分。如…</p>
-
-            </a>
-          </li>
-
-          <li>
-            <a class="post-link" href="/blog/2024/10131513/">
-              <h3 class="post-title">又回来了，一些碎碎念，关于巨猎AOTTG</h3>
-              <time class="post-date" datetime="2024-10-14">2024.10.14</time>
-              <p class="post-summary">老域名fenglee.com用了很久，竟然忘了续费，无了。再想继续购买，价格已经涨得离谱（都怪我让这个域名火了一段时间）。其实这个域名当时也并不是非常满意，索…</p>
-
-            </a>
-          </li>
+        <li><a href="/blog/2024/10131513/" class="story">
+          <div>
+            <div class="meta"><time datetime="2024-10-14">2024.10.14</time>
+              <span><svg class="icon icon-time" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.4 2"/></svg>2 分钟</span></div>
+            <h3>又回来了，一些碎碎念，关于巨猎AOTTG</h3>
+            <p>老域名fenglee.com用了很久，竟然忘了续费，无了。再想继续购买，价格已经涨得离谱（都怪我让这个域名火了一段时间）。其实这个域名当时也并不是非常满意，索…</p>
+          </div>
+          <img class="pixel stamp stamp-pad" src="/feng/art/pad.png" width="96" height="80" alt="">
+        </a></li>
 
       </ul>
 
 
     </section>
-    <aside class="home-aside" aria-labelledby="author-title">
-      <h2 id="author-title">关于Feng</h2>
-      <p>2007 年从 Flash 游戏入行，做过《奥库兹的冒险者》《巨人的猎手》和《FR LEGENDS》。</p>
-      <a class="text-link" href="/about/">更多关于我 <span aria-hidden="true">↗</span></a>
-      <h3>游戏作品</h3>
-      <ul class="project-list">
-        <li><a href="/about/#arcuz">Arcuz I &amp; II <span aria-hidden="true">↗</span></a></li>
-        <li><a href="/about/#aottg">Attack on Titan Tribute Game <span aria-hidden="true">↗</span></a></li>
-        <li><a href="/about/#fr-legends">FR LEGENDS <span aria-hidden="true">↗</span></a></li>
-      </ul>
+    <aside class="shelf">
+      <section>
+        <div class="block-title">
+          <h2><svg class="icon icon-pad" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6h8c3 0 4 1 5 5l1 5c.4 3-2.4 4-4 2l-2.3-2.6H8.3L6 18c-1.6 2-4.4 1-4-2l1-5c1-4 2-5 5-5Z"/><path d="M8 9v4m-2-2h4m5 1h.1M18 10h.1"/></svg>游戏作品</h2>
+          <a href="/about/">关于我 <svg class="icon icon-next" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+        </div>
+        <ul class="games">
+
+          <li><a href="/about/#fr-legends">
+            <img alt="" src="/images/fr.png" width="76" height="50">
+            <div><h3>FR LEGENDS</h3><p>2018 <span>·</span> 赛车手游</p></div>
+            <svg class="icon icon-go" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+          </a></li>
+
+          <li><a href="/about/#aottg">
+            <img alt="" src="/images/aottg.jpg" width="76" height="50">
+            <div><h3>巨人的猎手</h3><p>2013 <span>·</span> AOTTG</p></div>
+            <svg class="icon icon-go" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+          </a></li>
+
+          <li><a href="/about/#arcuz">
+            <img alt="" src="/images/arcuz1.png" width="76" height="50">
+            <div><h3>Arcuz I &amp; II</h3><p>2009–2011 <span>·</span> Flash 游戏</p></div>
+            <svg class="icon icon-go" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+          </a></li>
+
+        </ul>
+      </section>
+      <section>
+        <div class="block-title">
+          <h2><svg class="icon icon-camera" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M5 6h2l2-3h6l2 3h2a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3Z"/><circle cx="12" cy="13" r="4"/></svg>相册</h2>
+          <a href="/gallery/">全部相册 <svg class="icon icon-next" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+        </div>
+        <div class="snaps">
+
+          <a href="/gallery/CARS-MY-BRZ.html" title="我的 BRZ"><img src="/gallery/media/thumbs/CARS/MY%20BRZ/2023_07_28_17_56_IMG_7401.JPG" alt="我的 BRZ" width="120" height="120" loading="lazy"></a>
+
+          <a href="/gallery/PHOTOGRAPH-AURORA.html" title="极光"><img src="/gallery/media/thumbs/PHOTOGRAPH/AURORA/2022_10_31_15_29_IMG_3312.JPG" alt="极光" width="120" height="120" loading="lazy"></a>
+
+          <a href="/gallery/GUNPLA-HGUC-ZETA.html" title="高达模型"><img src="/gallery/media/thumbs/GUNPLA/HGUC%20ZETA/IMG_4727.JPG" alt="高达模型" width="120" height="120" loading="lazy"></a>
+
+          <a href="/gallery/RC-TAMIYA-FORD-GT-MKII.html" title="福特 GT 遥控车"><img src="/gallery/media/thumbs/RC/TAMIYA%20FORD%20GT%20MKII/IMG_5003.JPG" alt="福特 GT 遥控车" width="120" height="120" loading="lazy"></a>
+
+          <a href="/gallery/PHOTOGRAPH-%E4%B8%89%E6%B1%9F%E7%A8%8B%E9%98%B3.html" title="三江程阳"><img src="/gallery/media/thumbs/PHOTOGRAPH/%E4%B8%89%E6%B1%9F%E7%A8%8B%E9%98%B3/2024_04_13_14_12_IMG_4544.JPG" alt="三江程阳" width="120" height="120" loading="lazy"></a>
+
+          <a href="/gallery/RC-MST-E30.html" title="E30 遥控车"><img src="/gallery/media/thumbs/RC/MST%20E30/102A2457.JPG" alt="E30 遥控车" width="120" height="120" loading="lazy"></a>
+
+        </div>
+      </section>
     </aside>
   </div>
 </main>
@@ -136,8 +189,15 @@
       <span class="visit-fallback">—</span>
     </span>
   </div>
-  <a href="/archives/">文章归档 <span aria-hidden="true">↗</span></a>
+  <a href="#top">回到顶部 <svg class="icon icon-up" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-6 6 6-6 6 6"/></svg></a>
 </footer>
 
+  <dialog aria-label="搜索文章">
+    <div class="search-field">
+      <svg class="icon icon-search" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="7.3"/><path d="m16 16 5 5"/></svg><input type="search" placeholder="搜索文章标题和正文" aria-label="搜索文章标题和正文" autofocus>
+      <button type="button" aria-label="关闭搜索"><svg class="icon icon-close" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+    </div>
+    <div class="results" aria-live="polite"></div>
+  </dialog>
 </body>
 </html>
